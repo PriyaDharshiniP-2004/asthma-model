@@ -1,0 +1,48 @@
+# ─── Virtual Environments ───────────────────────────────
+*_env/
+venv/
+.venv/
+env/
+
+# ─── Python Cache ───────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ─── Trained Model Files (large, regenerable) ──────────
+*.cbm
+*.pt
+*.h5
+*.weights.h5
+*.pkl
+*.joblib
+*.onnx
+*.zip.zip
+autogluon/autogluon_asthma_model/
+
+# ─── Large ZIP Archives ────────────────────────────────
+ft_transformer.zip
+grande.zip
+tabnet.zip
+
+
+
+# ─── CatBoost Internal Logs ────────────────────────────
+catboost_info/
+
+# ─── IDE / Editor ──────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── Jupyter ───────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ─── OS Files ──────────────────────────────────────────
+desktop.ini
